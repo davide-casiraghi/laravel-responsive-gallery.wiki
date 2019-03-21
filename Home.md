@@ -35,6 +35,11 @@ This command will publish in your application this folders:
 
 In this way it's possible for you to customize them.
 
+
+### Run the migration
+
+```php artisan migrate ```
+
 #### Load the JS file
 
 In the **resources/js/app.js** file of your application require the **Bricklayer**, **Fancybox 3** and **responsiveGallery.js** files before the Vue object get instanciated:
