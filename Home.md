@@ -39,7 +39,8 @@ In this way it's possible for you to customize them.
 #### Run the migration
 
 ```php artisan migrate ```   
-To create the gallery_images table.
+
+To create the gallery_images table in your database.
 
 #### Load the JS file
 
