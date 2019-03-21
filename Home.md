@@ -36,8 +36,8 @@ This command will publish in your application this folders:
 In this way it's possible for you to customize them.
 
 
-### Run the migration
-
+#### Run the migration
+Create the gallery_images table.
 ```php artisan migrate ```
 
 #### Load the JS file
