@@ -86,7 +86,7 @@ $body = $gallery->getGallery($body, $publicPath);
 - **column_width**: it can be set to this specific values (150, 200, 250, 300, 350, 400). If you need you can add more in the SCSS file.
 - **gutter**: it can be set to this specific values (0, 10, 20, 30, 40, 50). 
 
-Then in the Blade view.
+Then in the Blade view to show the HTML.
 ```php
 {!!$body!!}
 ```
