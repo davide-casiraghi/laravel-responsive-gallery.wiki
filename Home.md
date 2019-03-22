@@ -76,11 +76,6 @@ If you are using **Laravel**, you can use the method getGallery() in the show() 
 
 ```php
 $gallery = new ResponsiveGalleryFactory();
-
-$body = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. <br />
-         {# gallery src=[holiday_images/london] column_width=[300] gutter=[2] #}
-         <br /> Etiam aliquet orci tortor. ";
-
 $publicPath = public_path("storage");
 $body = $gallery->getGallery($body, $publicPath);
 ```
